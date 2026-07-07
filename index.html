@@ -26,12 +26,10 @@
     }
 }
 
-/* พื้นหลัง */
 body{
     background:linear-gradient(-45deg,#ffffff,#d9d9d9,#8c8c8c,#595959,#bfbfbf);
     background-size:400% 400%;
     animation:gradientMove 12s ease infinite;
-
     display:flex;
     justify-content:center;
     align-items:center;
@@ -39,36 +37,35 @@ body{
     padding:20px;
 }
 
-/* กรอบไล่สี */
 .card{
-    width:390px;
+    width:420px;
     padding:3px;
     border-radius:22px;
-
     background:linear-gradient(-45deg,#ffffff,#cfcfcf,#666666,#a6a6a6,#f2f2f2);
     background-size:400% 400%;
     animation:gradientMove 6s linear infinite;
-
     box-shadow:0 15px 35px rgba(0,0,0,.35);
+    transition:.4s;
 }
 
-/* เนื้อในการ์ด */
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 50px rgba(0,0,0,.4);
+}
+
 .card-inner{
     background:#fff;
     border-radius:19px;
     overflow:hidden;
 }
 
-/* ส่วนหัว */
 .header{
     height:130px;
-
     background:linear-gradient(-45deg,#f2f2f2,#9e9e9e,#5e5e5e,#d6d6d6);
     background-size:400% 400%;
     animation:gradientMove 8s linear infinite;
 }
 
-/* รูปโปรไฟล์ */
 .avatar{
     width:130px;
     height:130px;
@@ -76,11 +73,9 @@ body{
     border:5px solid white;
     background:#d9d9d9;
     margin:-65px auto 15px;
-
     display:flex;
     justify-content:center;
     align-items:center;
-
     font-size:60px;
     transition:.4s;
 }
@@ -90,65 +85,61 @@ body{
 }
 
 .content{
-    padding:20px 30px 35px;
+    padding:25px;
 }
 
-/* ชื่อ */
 h1{
     font-size:36px;
+    text-align:center;
     margin-bottom:8px;
-
-    background:linear-gradient(
-        90deg,
-        #ffffff,
-        #9e9e9e,
-        #3d3d3d,
-        #ffffff,
-        #9e9e9e
-    );
-
+    background:linear-gradient(90deg,#ffffff,#9e9e9e,#3d3d3d,#ffffff,#9e9e9e);
     background-size:300%;
-
     -webkit-background-clip:text;
     -webkit-text-fill-color:transparent;
-
     animation:gradientMove 4s linear infinite;
 }
 
-/* รายละเอียด */
 h3{
     color:#666;
+    text-align:center;
     margin-bottom:20px;
     font-weight:normal;
 }
 
 .section{
-    text-align:left;
-    margin-top:22px;
+    margin-top:20px;
+    padding:18px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
 }
 
-/* หัวข้อ */
+.section:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+/* สีพาสเทล */
+.about{
+    background:#FFE5EC;
+    border-left:8px solid #FF8FAB;
+}
+
+.favorite{
+    background:#E3F2FD;
+    border-left:8px solid #64B5F6;
+}
+
+.personality{
+    background:#E8F5E9;
+    border-left:8px solid #66BB6A;
+}
+
 .section h2{
-
-    margin-bottom:10px;
-    padding-bottom:5px;
-
-    border-bottom:2px solid #ddd;
-
-    background:linear-gradient(
-        90deg,
-        #ffffff,
-        #757575,
-        #1f1f1f,
-        #ffffff
-    );
-
-    background-size:300%;
-
-    -webkit-background-clip:text;
-    -webkit-text-fill-color:transparent;
-
-    animation:gradientMove 5s linear infinite;
+    color:#444;
+    margin-bottom:12px;
+    padding-bottom:6px;
+    border-bottom:2px solid rgba(0,0,0,.15);
 }
 
 .section p{
@@ -156,38 +147,27 @@ h3{
     line-height:1.8;
 }
 
-ul{
-    padding-left:22px;
+.section ul{
+    padding-left:20px;
 }
 
-li{
-    color:#555;
+.section li{
     margin:10px 0;
+    color:#444;
 }
 
-/* Footer */
 .footer{
     margin-top:25px;
-    color:#777;
     text-align:center;
+    color:#777;
     font-style:italic;
 }
-
-/* Hover การ์ด */
-.card:hover{
-    transform:translateY(-8px);
-    transition:.4s;
-    box-shadow:0 25px 50px rgba(0,0,0,.4);
-}
-
 </style>
-
 </head>
 
 <body>
 
 <div class="card">
-
 <div class="card-inner">
 
 <div class="header"></div>
@@ -201,8 +181,7 @@ li{
 <h1>Tao Tao</h1>
 
 <h3>แมวสีเทา • อายุ 2 ขวบ</h3>
-
-<div class="section">
+<div class="section about">
 
 <h2>เกี่ยวกับฉัน</h2>
 
@@ -214,7 +193,7 @@ li{
 
 </div>
 
-<div class="section">
+<div class="section favorite">
 
 <h2>สิ่งที่ชอบ</h2>
 
@@ -226,29 +205,28 @@ li{
 </ul>
 
 </div>
-
-<div class="section">
+<div class="section personality">
 
 <h2>ลักษณะนิสัย</h2>
 
 <ul>
-<li>🐾 กระฉับกระเฉง</li>
-<li>🐾 ขี้สงสัย ช่างสำรวจ</li>
-<li>🐾 ขี้เล่น</li>
-<li>🐾 ชอบอยู่ในที่เย็นสบาย</li>
+    <li>🐾 กระฉับกระเฉง</li>
+    <li>🐾 ขี้สงสัย ช่างสำรวจ</li>
+    <li>🐾 ขี้เล่น</li>
+    <li>🐾 ชอบอยู่ในที่เย็นสบาย</li>
 </ul>
 
 </div>
 
 <div class="footer">
-Made with ❤️ by Tao Tao
+    Made with ❤️ by Tao Tao
 </div>
 
-</div>
+</div> <!-- content -->
 
-</div>
+</div> <!-- card-inner -->
 
-</div>
+</div> <!-- card -->
 
 </body>
 </html>
